@@ -13,3 +13,6 @@ https://stackoverflow.com/questions/40417951/heroku-application-error-python-fla
 算了先用ngrok吧
 教學
 https://qiu-yan-ming.gitbook.io/python-chatbot/shi-yong-line-bot-sdk
+
+python的verify webhook一直404，
+要找為什麼
