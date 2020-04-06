@@ -28,3 +28,6 @@ https://stackoverflow.com/questions/24939591/how-to-get-tables-from-postgresql-i
 https://stackoverflow.com/questions/769683/show-tables-in-postgresql
 
 我建一個addons的sql好像就是一個dataset為單位(他已經幫我建好了)，我能增減的部分只有table的樣子(用\dt指令應該是秀出所有我可用的table)
+---------------------------------
+my sql 與 postgres sql的差別
+https://buzzorange.com/techorange/2016/08/02/uber-db-mysql-postgres/
