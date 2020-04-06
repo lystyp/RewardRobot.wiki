@@ -5,8 +5,8 @@ heroku的sql系統是用Heroku Postgres
 https://devcenter.heroku.com/articles/heroku-postgresql#set-up-postgres-on-windows
 裝好之後可以用
 heroku pg:psql -a app名字
-去聯heroku上的addons的sql
-https://stackoverflow.com/questions/24939591/how-to-get-tables-from-postgresql-in-heroku
+去連heroku上的addons的sql
+https://stackoverflow.com/questions/769683/show-tables-in-postgresql
 
 有error
 cannot connect to Heroku Postgres - error “server closed the connection unexpectedly”
@@ -16,4 +16,15 @@ cannot connect to Heroku Postgres - error “server closed the connection unexpe
 SQLhttps://www.1keydata.com/tw/sql/sqldistinct.htm
 
 ------------------------
-我建一個addons的sql好像就是一個dataset為單位，我能增減的部分只有table的樣子
+show all database
+https://www.postgresqltutorial.com/postgresql-show-databases/
+有超級多的啦!根本不知道幹嘛用的
+
+秀現在正在用的database
+https://stackoverflow.com/questions/24939591/how-to-get-tables-from-postgresql-in-heroku
+
+秀目前的database有的table
+指令:\dt
+https://stackoverflow.com/questions/769683/show-tables-in-postgresql
+
+我建一個addons的sql好像就是一個dataset為單位(他已經幫我建好了)，我能增減的部分只有table的樣子(用\dt指令應該是秀出所有我可用的table)
