@@ -1,0 +1,16 @@
+https://ithelp.ithome.com.tw/articles/10219773
+
+heroku的sql系統是用Heroku Postgres 
+我先把它安裝起來，才可以在地端測試我的sql的code能不能跑吧?
+https://devcenter.heroku.com/articles/heroku-postgresql#set-up-postgres-on-windows
+裝好之後可以用
+heroku pg:psql -a app名字
+去聯heroku上的addons的sql
+https://stackoverflow.com/questions/24939591/how-to-get-tables-from-postgresql-in-heroku
+
+有error
+cannot connect to Heroku Postgres - error “server closed the connection unexpectedly”
+是因為被內網擋住了
+--------------------------------------------
+快速複習SQL語法
+SQLhttps://www.1keydata.com/tw/sql/sqldistinct.htm
