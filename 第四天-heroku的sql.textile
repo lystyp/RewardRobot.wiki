@@ -14,3 +14,6 @@ cannot connect to Heroku Postgres - error “server closed the connection unexpe
 --------------------------------------------
 快速複習SQL語法
 SQLhttps://www.1keydata.com/tw/sql/sqldistinct.htm
+
+------------------------
+我建一個addons的sql好像就是一個dataset為單位，我能增減的部分只有table的樣子
