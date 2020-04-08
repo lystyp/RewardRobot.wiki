@@ -1,0 +1,14 @@
+psql怎麼跟heroku連?
+https://swf.com.tw/?p=1327
+進addons的psql的setting的view credentials 可以看到sql的所有資料
+
+------------------------------------------
+
+採到一個大雷!
+cursor = conn.cursor()
+每次call cursor()都會new 一個新實體，
+然後我的call本來是這樣寫
+conn.cursor().execute("SQL指令")
+rows = conn.cursor().fetchall()
+然後每次fetch都會有error說找不到東西，因為執行指令的cursor跟fetch的cursor根本不是同一個啊!!!!!
+傻眼
