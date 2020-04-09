@@ -17,5 +17,9 @@ connect實際上是從pool抓connection出來，close就是把connection丟回po
 
 ----------------------------------------------
 
+資料庫的操作建議
+Open a connection as late as possible, close a connection as soon as possible
+總之就是connect的時間越短越好，
+這應該是指盡快把connection丟回 pool吧?不是指物理上的斷連吧?
 
 
