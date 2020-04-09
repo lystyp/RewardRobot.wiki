@@ -1,0 +1,21 @@
+顯然不能每個request共用cursor，如果我的query結果被別人給fetch走了怎麼辦!!!
+那能不能共用connection呢?
+
+最好也是不要共用啦，因為每個connection，同時只支援一個指令執行，所以如果我同時10個使用者進來，同時query，
+十個query用同一個connection下指令，他會等第一個query return完，才return第二個，然後第三、第四.....
+(實測結果第一個return完第二個不是開始執行喔!是馬上return!!!)
+
+如果大家都用不同connection，就不會有這個問題啦!
+每次query就一個connection(或是我這次request有10個query，就這個request用一個connection呢?先不管這個)
+
+但每次connect又很花時間，所以常見的作法是，
+弄一個connection pool，裡面有很多的已經建立好的connection pool，誰要用就拿出來用，
+如果pool裡面的connection都被拿來用了，再有新的query就只好跟別人共用connection乖乖排隊啦~
+
+像有的sql好像就內建好了?
+connect實際上是從pool抓connection出來，close就是把connection丟回pool，而不是真的物理上的連線斷線
+
+----------------------------------------------
+
+
+
