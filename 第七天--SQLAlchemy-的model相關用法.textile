@@ -1,3 +1,8 @@
  一般的model class有人是繼承db.Modle有人是繼承base，
 但其實db.model只是base的擴充包而已，就用db.model吧!
 https://stackoverflow.com/questions/22698478/what-is-the-difference-between-the-declarative-base-and-db-model
+
+----------------------------------------------
+
+用SQLAlchemy連SQL，是要綁在flask的app底下?還是另外自己連?
+
