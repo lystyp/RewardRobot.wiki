@@ -1,8 +1,4 @@
- 一般的model class有人是繼承db.Modle有人是繼承base，
-但其實db.model只是base的擴充包而已，就用db.model吧!
-https://stackoverflow.com/questions/22698478/what-is-the-difference-between-the-declarative-base-and-db-model
 
-----------------------------------------------
 
 關於SQLAlchemy 的connection pool:
 
@@ -16,8 +12,6 @@ p.s 預設的pool_size會5，然後假如我connect一大堆都不close，他有
 所以預設會可以connect 15個connection，再多就會連不上了
 
 ----------------------------------------------
-
-用SQLAlchemy連SQL，是要綁在flask的app底下?還是另外自己連?
 
 用SQLAlchemy操作的table一定要有primary keyry key才行!不然會error
 
